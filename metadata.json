@@ -1,0 +1,5 @@
+{
+  "name": "Floral Word Guess",
+  "description": "A relaxing word guessing game powered by Gemini. Guess the word based on a single letter hint.",
+  "requestFramePermissions": []
+}
